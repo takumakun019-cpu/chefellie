@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#FF6B35" />
+
+<title>Chef Ellie's 500 Secret Recipes | Easy, Delicious Meals for Every Home Cook</title>
+<meta name="description" content="Unlock 500 secret recipes from Chef Ellie — family favorites, restaurant-quality dinners, desserts, snacks and hidden culinary secrets. Beginner-friendly. Instant download." />
+<meta name="author" content="Chef Ellie" />
+<meta name="keywords" content="cookbook, recipes, Chef Ellie, easy recipes, family dinners, desserts, ebook, cooking, beginner recipes" />
+<link rel="canonical" href="https://chefellie.gumroad.com/l/chefellie500secretrecipes" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Chef Ellie's 500 Secret Recipes" />
+<meta property="og:description" content="Discover 500 mouthwatering recipes — family favorites, restaurant-quality meals, desserts, snacks and hidden culinary secrets, all in one incredible cookbook." />
+<meta property="og:image" content="model.png" />
+<meta property="og:url" content="https://chefellie.gumroad.com/l/chefellie500secretrecipes" />
+<meta property="og:site_name" content="Chef Ellie" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Chef Ellie's 500 Secret Recipes" />
+<meta name="twitter:description" content="500 easy, delicious recipes for busy home cooks. Instant download." />
+<meta name="twitter:image" content="model.png" />
+
+<!-- Favicon placeholder (CE monogram, no emoji) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FF6B35'/%3E%3Cstop offset='1' stop-color='%23FF914D'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' fill='white' text-anchor='middle'%3ECE%3C/text%3E%3C/svg%3E" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<!-- Structured data (SEO) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "Chef Ellie's 500 Secret Recipes",
+  "author": { "@type": "Person", "name": "Chef Ellie" },
+  "bookFormat": "https://schema.org/EBook",
+  "description": "500 carefully curated, beginner-friendly recipes — breakfasts, dinners, desserts, snacks and secret chef tips.",
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "10000" },
+  "offers": { "@type": "Offer", "url": "https://chefellie.gumroad.com/l/chefellie500secretrecipes", "availability": "https://schema.org/InStock" }
+}
+</script>
+
+<style>
+  :root{
+    --o1:#FF6B35;            /* primary gradient start */
+    --o2:#FF914D;            /* primary gradient end   */
+    --accent:#FFD166;        /* secondary accent       */
+    --highlight:#FFB703;     /* highlight              */
+    --ink:#2D2D2D;           /* dark text              */
+    --ink-soft:#6f6a64;
+    --bg:#FFF9F5;            /* background             */
+    --card:#FFFFFF;          /* card background        */
+    --success:#06D6A0;       /* success                */
+
+    --grad:linear-gradient(135deg,var(--o1) 0%,var(--o2) 100%);
+    --grad-warm:linear-gradient(135deg,var(--highlight),var(--o1) 60%,var(--o2));
+    --line:#f1e6dc;
+
+    --shadow-sm:0 6px 18px rgba(255,107,53,.10);
+    --shadow-md:0 18px 44px rgba(255,107,53,.16);
+    --shadow-lg:0 34px 80px rgba(255,107,53,.22);
+
+    --radius:24px;
+    --radius-sm:18px;
+    --maxw:1200px;
+    --ease:cubic-bezier(.16,.84,.44,1);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.65;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  h1,h2,h3,.display{font-family:'Fraunces',Georgia,serif;line-height:1.07;letter-spacing:-.01em}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px;position:relative}
+
+  .gtext{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:.6em;justify-content:center;
+    font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.1rem;
+    color:#fff;background:var(--grad);background-size:160% 160%;
+    padding:19px 38px;border-radius:999px;border:none;cursor:pointer;
+    box-shadow:0 14px 34px rgba(255,107,53,.42);
+    transition:transform .25s var(--ease),box-shadow .3s var(--ease),background-position .6s var(--ease);
+    position:relative;overflow:hidden;white-space:nowrap;isolation:isolate;
+  }
+  .btn .ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .btn::after{content:"";position:absolute;top:0;left:-130%;width:65%;height:100%;
+    background:linear-gradient(120deg,transparent,rgba(255,255,255,.55),transparent);
+    transform:skewX(-20deg);transition:left .7s var(--ease);z-index:1}
+  .btn:hover{transform:translateY(-3px) scale(1.04);background-position:100% 0;
+    box-shadow:0 22px 50px rgba(255,107,53,.55),0 0 34px rgba(255,177,3,.5)}
+  .btn:hover::after{left:140%}
+  .btn:active{transform:translateY(-1px) scale(1.01)}
+  .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .btn-lg{font-size:1.25rem;padding:23px 50px}
+  .btn-ghost{background:#fff;color:var(--o1);border:2px solid #ffe2cf;box-shadow:var(--shadow-sm)}
+  .btn-ghost:hover{box-shadow:var(--shadow-md);border-color:var(--accent);background:#fff}
+
+  .pulse{position:relative}
+  .pulse::before{content:"";position:absolute;inset:0;border-radius:999px;z-index:-1;
+    box-shadow:0 0 0 0 rgba(255,107,53,.55);animation:pulse 2.2s var(--ease) infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,107,53,.5)}70%{box-shadow:0 0 0 22px rgba(255,107,53,0)}100%{box-shadow:0 0 0 0 rgba(255,107,53,0)}}
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0;transform:translateY(40px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+  .d4{transition-delay:.32s}.d5{transition-delay:.4s}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+    .btn::after,.pulse::before,.blob,.floaty,.float-card{animation:none!important}
+  }
+
+  .eyebrow{display:inline-flex;align-items:center;gap:.5em;font-weight:800;font-size:.8rem;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--o1);background:#fff;
+    padding:9px 18px;border-radius:999px;box-shadow:var(--shadow-sm);border:1px solid var(--line)}
+  .section{padding:104px 0;position:relative}
+  .section-head{text-align:center;max-width:720px;margin:0 auto 60px}
+  .section-head h2{font-size:clamp(2.1rem,4.4vw,3.3rem);font-weight:700}
+  .section-head p{color:var(--ink-soft);font-size:1.14rem;margin-top:14px}
+  .center-cta{text-align:center;margin-top:56px}
+
+  /* ---------- Blobs ---------- */
+  .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.45;z-index:0;pointer-events:none}
+  .blob.b1{width:420px;height:420px;background:radial-gradient(closest-side,rgba(255,107,53,.55),transparent);top:-120px;right:-80px;animation:drift 14s ease-in-out infinite}
+  .blob.b2{width:360px;height:360px;background:radial-gradient(closest-side,rgba(255,209,102,.6),transparent);bottom:-120px;left:-90px;animation:drift 18s ease-in-out infinite reverse}
+  .blob.b3{width:300px;height:300px;background:radial-gradient(closest-side,rgba(6,214,160,.4),transparent);top:40%;left:55%;animation:drift 16s ease-in-out infinite}
+  @keyframes drift{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(40px,-30px) scale(1.08)}66%{transform:translate(-30px,25px) scale(.95)}}
+
+  .divider{display:block;width:100%;height:64px;line-height:0}
+  .divider svg{width:100%;height:100%;display:block}
+
+  /* ---------- Top bar ---------- */
+  header.topbar{position:sticky;top:0;z-index:60;backdrop-filter:saturate(150%) blur(14px);
+    background:rgba(255,249,245,.82);border-bottom:1px solid var(--line)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:11px;font-family:'Fraunces',serif;font-weight:700;font-size:1.3rem}
+  .brand .logo{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;
+    background:var(--grad);box-shadow:var(--shadow-sm)}
+  .brand .logo svg{width:24px;height:24px;fill:#fff}
+  .topbar .btn{padding:12px 24px;font-size:.95rem}
+  .nav-cta{display:none}
+  @media(min-width:560px){.nav-cta{display:inline-flex}}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 640px at 88% -8%,rgba(255,209,102,.4),transparent 60%),
+      radial-gradient(900px 560px at -5% 110%,rgba(255,107,53,.16),transparent 55%),
+      linear-gradient(180deg,#fff6ee,var(--bg));}
+  .hero::before{content:"";position:absolute;inset:0;z-index:0;opacity:.5;pointer-events:none;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Cg fill='none' stroke='%23FF6B35' stroke-opacity='0.07' stroke-width='2'%3E%3Ccircle cx='30' cy='30' r='13'/%3E%3Cpath d='M95 16v26M101 16v12a3 3 0 01-6 0V16M98 28v26'/%3E%3Cpath d='M30 95c0-8 5-13 12-13s12 5 12 13z'/%3E%3Cline x1='42' y1='95' x2='42' y2='118'/%3E%3Cpath d='M112 92c8 0 14 6 14 14s-6 14-14 14-14-6-14-14'/%3E%3Cline x1='112' y1='106' x2='126' y2='106'/%3E%3C/g%3E%3C/svg%3E");}
+  .hero .wrap{display:grid;grid-template-columns:1fr;gap:40px;align-items:center;
+    padding-top:60px;padding-bottom:84px;z-index:2}
+  .hero h1{font-size:clamp(2.7rem,7vw,5rem);font-weight:900}
+  .hero p.sub{font-size:1.2rem;color:var(--ink-soft);margin:24px 0 34px;max-width:560px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .trust-badge{display:inline-flex;align-items:center;gap:12px;margin-bottom:22px;background:#fff;
+    border:1px solid var(--line);border-radius:999px;padding:8px 18px 8px 8px;box-shadow:var(--shadow-sm);
+    font-weight:700;font-size:.92rem}
+  .trust-badge .pill{background:var(--grad);color:#fff;border-radius:999px;padding:5px 12px;font-size:.8rem;font-weight:800}
+  .trust{display:flex;align-items:center;gap:12px;margin-top:26px;flex-wrap:wrap;color:var(--ink-soft);font-size:.95rem}
+
+  /* rating component */
+  .rating{display:inline-flex;align-items:center;gap:3px;line-height:0}
+  .rating svg{width:18px;height:18px;fill:var(--highlight)}
+  .rating.sm svg{width:15px;height:15px}
+  .rating.lg svg{width:22px;height:22px}
+
+  /* hero media */
+  .hero-media{position:relative;justify-self:center;width:100%;max-width:660px}
+  .hero-stage{position:relative;display:flex;justify-content:center;align-items:flex-end;padding:24px 10px}
+  .hero-glow{position:absolute;inset:4% 8% 0 8%;border-radius:50%;
+    background:radial-gradient(closest-side,rgba(255,145,77,.5),transparent 72%);filter:blur(14px);z-index:0}
+  .chef-card{position:relative;z-index:2;border-radius:30px;background:linear-gradient(160deg,#fff,#fff4ea);
+    padding:14px;box-shadow:var(--shadow-lg);border:1px solid var(--line);max-width:360px}
+  .chef-card img{border-radius:20px;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+
+  /* Hero figure: large, half-body crop, no white card */
+  .chef-figure{position:relative;z-index:2;width:100%;max-width:600px;
+    filter:drop-shadow(0 34px 46px rgba(255,107,53,.30))}
+  .chef-figure img{display:block;width:100%;height:clamp(500px,92vw,620px);
+    object-fit:cover;object-position:top center;background:transparent;
+    -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);
+    mask-image:linear-gradient(180deg,#000 80%,transparent 100%)}
+
+  /* 3D ebook mockup */
+  .ebook{position:relative;perspective:1100px}
+  .ebook .book{position:relative;width:160px;aspect-ratio:3/4;transform:rotateY(-22deg) rotateX(4deg);
+    transform-style:preserve-3d;transition:transform .6s var(--ease);border-radius:6px 12px 12px 6px;
+    box-shadow:var(--shadow-lg)}
+  .ebook:hover .book{transform:rotateY(-12deg) rotateX(2deg)}
+  .ebook .cover{position:absolute;inset:0;border-radius:6px 12px 12px 6px;overflow:hidden;
+    background:var(--grad);color:#fff;display:flex;flex-direction:column;justify-content:space-between;
+    padding:16px 16px 16px 22px;border:1px solid rgba(255,255,255,.25)}
+  .ebook .cover .label{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.92}
+  .ebook .cover .num{font-family:'Fraunces',serif;font-weight:900;font-size:2.6rem;line-height:.9}
+  .ebook .cover .ttl{font-family:'Fraunces',serif;font-weight:700;font-size:1.05rem;line-height:1.05}
+  .ebook .cover .by{font-size:.62rem;font-weight:700;opacity:.95;letter-spacing:.04em}
+  .ebook .cover::after{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:rgba(0,0,0,.22)}
+  .ebook .cover::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:3px;background:rgba(255,255,255,.18)}
+  .ebook .pages{position:absolute;top:3px;bottom:3px;right:-9px;width:11px;
+    background:repeating-linear-gradient(to right,#fff,#fff 1px,#efe2d4 1px,#efe2d4 3px);
+    transform:rotateY(28deg);transform-origin:left;border-radius:0 3px 3px 0}
+
+  /* hero ebook placement beside chef */
+  .hero-stage .ebook{position:absolute;right:-2px;bottom:14px;z-index:3;animation:floaty 6s ease-in-out infinite}
+
+  /* floating recipe cards */
+  .float-card{position:absolute;z-index:4;background:#fff;border-radius:16px;box-shadow:var(--shadow-md);
+    border:1px solid var(--line);padding:8px;width:138px;animation:floaty 6s ease-in-out infinite}
+  .float-card img{border-radius:11px;width:100%;height:64px;object-fit:cover}
+  .float-card .cap{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:7px 4px 2px;font-weight:800;font-size:.74rem}
+  .float-card .cap .rating svg{width:11px;height:11px}
+  .fc-1{top:-6px;left:-18px;animation-duration:6.5s}
+  .fc-2{bottom:28px;right:-26px;animation-duration:7.5s;animation-delay:.6s}
+  .badge-best{position:absolute;z-index:5;top:-2px;right:30px;background:var(--grad);color:#fff;
+    font-weight:800;font-size:.78rem;padding:8px 14px;border-radius:999px;box-shadow:var(--shadow-md);
+    display:inline-flex;align-items:center;gap:7px;animation:floaty 5.4s ease-in-out infinite .3s}
+  .badge-best svg{width:15px;height:15px;fill:#fff}
+  @keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-13px) rotate(2deg)}}
+
+  @media(min-width:940px){
+    .hero .wrap{grid-template-columns:1.05fr .95fr;gap:54px;padding-top:90px;padding-bottom:108px}
+    .hero-media{justify-self:end}
+    .chef-card{max-width:380px}
+    .chef-figure{max-width:660px}
+    .chef-figure img{height:760px}
+    .ebook .book{width:184px}
+  }
+
+  /* ---------- Social proof strip ---------- */
+  .strip{background:var(--ink);color:#fff;position:relative;z-index:2}
+  .strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 36px;padding:20px 22px;text-align:center}
+  .strip span{font-weight:700;font-size:.98rem;display:inline-flex;gap:9px;align-items:center}
+  .strip .ic{width:18px;height:18px;fill:none;stroke:var(--success);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .strip .rating svg{width:16px;height:16px}
+
+  /* ---------- Generic grid + cards ---------- */
+  .grid{display:grid;gap:28px}
+  .benefits-grid{grid-template-columns:repeat(1,1fr)}
+  @media(min-width:620px){.benefits-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:980px){.benefits-grid{grid-template-columns:repeat(3,1fr)}}
+
+  .icard{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow-sm);
+    transition:transform .32s var(--ease),box-shadow .32s var(--ease),border-color .32s var(--ease);display:flex;flex-direction:column}
+  .icard::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--grad);
+    transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease);z-index:3}
+  .icard:hover{transform:translateY(-8px);box-shadow:var(--shadow-md),0 0 30px rgba(255,177,3,.22);border-color:#ffe2cf}
+  .icard:hover::before{transform:scaleX(1)}
+  .icard .media{position:relative;overflow:hidden;aspect-ratio:16/10}
+  .icard .media img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+  .icard:hover .media img{transform:scale(1.07)}
+  .icard .body{padding:26px 28px 30px}
+  .icard h3{font-size:1.32rem;font-weight:600;margin-bottom:6px}
+  .icard p{color:var(--ink-soft);font-size:1rem}
+
+  /* ---------- Recipe categories ---------- */
+  .cat-grid{grid-template-columns:repeat(1,1fr)}
+  @media(min-width:560px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:980px){.cat-grid{grid-template-columns:repeat(4,1fr)}}
+  .cat{position:relative;border-radius:var(--radius-sm);overflow:hidden;aspect-ratio:3/4;
+    box-shadow:var(--shadow-sm);border:1px solid var(--line);transition:transform .32s var(--ease),box-shadow .32s var(--ease)}
+  .cat:hover{transform:translateY(-7px);box-shadow:var(--shadow-md),0 0 26px rgba(255,107,53,.2)}
+  .cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+  .cat:hover img{transform:scale(1.09)}
+  .cat .overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(45,45,45,0) 38%,rgba(45,45,45,.82) 100%);z-index:1}
+  .cat .meta{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:20px;color:#fff}
+  .cat .tag{display:inline-block;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);
+    border:1px solid rgba(255,255,255,.3);font-size:.68rem;font-weight:800;letter-spacing:.1em;
+    text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:9px}
+  .cat h3{font-size:1.18rem;font-weight:700;line-height:1.15}
+  .cat .dish{font-size:.85rem;opacity:.9;font-weight:600}
+
+  /* ---------- Alternating feature rows ---------- */
+  .feature{display:grid;grid-template-columns:1fr;gap:36px;align-items:center}
+  .feature + .feature{margin-top:80px}
+  .feature .shot{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-md);aspect-ratio:4/3}
+  .feature .shot img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+  .feature .shot:hover img{transform:scale(1.06)}
+  .feature h3{font-size:clamp(1.6rem,3.2vw,2.3rem);font-weight:700;margin-bottom:14px}
+  .feature p{color:var(--ink-soft);font-size:1.08rem;margin-bottom:14px}
+  .feature ul{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:24px}
+  .feature li{display:flex;gap:11px;align-items:flex-start;font-weight:600}
+  .feature li svg{width:22px;height:22px;flex:0 0 22px;fill:none;stroke:var(--success);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+  @media(min-width:860px){
+    .feature{grid-template-columns:1fr 1fr;gap:56px}
+    .feature.flip .shot{order:2}
+  }
+
+  /* ---------- Testimonials ---------- */
+  .tgrid{grid-template-columns:1fr}
+  @media(min-width:820px){.tgrid{grid-template-columns:repeat(3,1fr)}}
+  .quote{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:14px;height:100%;
+    transition:transform .32s var(--ease),box-shadow .32s var(--ease)}
+  .quote:hover{transform:translateY(-7px);box-shadow:var(--shadow-md)}
+  .quote blockquote{font-family:'Fraunces',serif;font-size:1.3rem;font-weight:500;line-height:1.42}
+  .quote .who{display:flex;align-items:center;gap:13px;margin-top:auto}
+  .quote .who img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:var(--shadow-sm)}
+  .quote .who .nm{font-weight:800}
+  .quote .who .role{font-size:.85rem;color:var(--ink-soft);font-weight:600}
+  .quote .verified{display:inline-flex;align-items:center;gap:5px;font-size:.78rem;font-weight:700;color:var(--success)}
+  .quote .verified svg{width:14px;height:14px;fill:none;stroke:var(--success);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
+  .proof-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:0 auto 46px;max-width:940px}
+  .proof{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:12px 20px;box-shadow:var(--shadow-sm);font-weight:700}
+  .proof .big{font-family:'Fraunces',serif;font-weight:900;color:var(--o1)}
+  .avatars{display:inline-flex}
+  .avatars img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid #fff;margin-left:-10px;box-shadow:var(--shadow-sm)}
+  .avatars img:first-child{margin-left:0}
+
+  /* ---------- Trust badges ---------- */
+  .trust-grid{grid-template-columns:repeat(2,1fr)}
+  @media(min-width:760px){.trust-grid{grid-template-columns:repeat(4,1fr)}}
+  .tbadge{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);
+    padding:30px 20px;box-shadow:var(--shadow-sm);transition:transform .32s var(--ease),box-shadow .32s var(--ease)}
+  .tbadge:hover{transform:translateY(-6px);box-shadow:var(--shadow-md)}
+  .tbadge .ring{width:64px;height:64px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;
+    background:linear-gradient(135deg,#fff1e3,#ffe1c6)}
+  .tbadge .ring svg{width:30px;height:30px;fill:none;stroke:var(--o1);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .tbadge h3{font-size:1.05rem;font-weight:800;font-family:'Plus Jakarta Sans',sans-serif}
+  .tbadge p{font-size:.88rem;color:var(--ink-soft);margin-top:4px}
+
+  /* ---------- Stats ---------- */
+  .stats{position:relative;overflow:hidden;background:var(--ink);color:#fff}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  @media(min-width:760px){.stats-grid{grid-template-columns:repeat(4,1fr)}}
+  .stat{text-align:center;padding:16px}
+  .stat .num{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(2.4rem,5.5vw,3.6rem);line-height:1;
+    background:linear-gradient(135deg,var(--accent),var(--o1));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat .lbl{margin-top:8px;color:#e9ddc9;font-weight:700}
+
+  /* ---------- Final CTA ---------- */
+  .finale{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--bg),#fff4ea)}
+  .finale-card{position:relative;border-radius:32px;overflow:hidden;background:var(--grad);color:#fff;
+    box-shadow:var(--shadow-lg);display:grid;grid-template-columns:1fr;gap:30px;align-items:center;
+    padding:clamp(34px,5vw,64px)}
+  .finale-card::before{content:"";position:absolute;inset:0;z-index:0;
+    background:radial-gradient(700px 360px at 80% -10%,rgba(255,255,255,.3),transparent 60%)}
+  .finale-card>*{position:relative;z-index:1}
+  .finale-copy .eyebrow{background:rgba(255,255,255,.18);color:#fff;border-color:rgba(255,255,255,.35)}
+  .finale-copy h2{font-size:clamp(2.1rem,5vw,3.3rem);font-weight:700;margin:14px 0}
+  .finale-copy p{font-size:1.16rem;opacity:.96;margin-bottom:30px;max-width:560px}
+  .finale-copy .btn{background:#fff;color:var(--o1);box-shadow:0 16px 40px rgba(0,0,0,.22),0 0 30px rgba(255,255,255,.4);white-space:normal;max-width:100%}
+  .finale-copy .btn:hover{box-shadow:0 22px 54px rgba(0,0,0,.3),0 0 44px rgba(255,255,255,.6)}
+  .finale-guarantee{margin-top:20px;font-size:.95rem;opacity:.95;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+  .finale-guarantee span{display:inline-flex;align-items:center;gap:7px}
+  .finale-guarantee svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .finale-visual{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:300px}
+  .finale-visual .chef-card{max-width:280px;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3)}
+  .finale-visual .ebook{position:absolute;right:8%;bottom:6%}
+  .finale-visual .ebook .book{width:140px}
+  @media(min-width:900px){
+    .finale-card{grid-template-columns:1.1fr .9fr;gap:40px;padding:clamp(48px,5vw,80px)}
+    .finale-visual{min-height:380px}
+  }
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--ink);color:#e9ddc9;padding:50px 0 calc(50px + env(safe-area-inset-bottom))}
+  footer .wrap{display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center}
+  footer .brand{color:#fff}
+  footer .flinks{display:flex;gap:22px;flex-wrap:wrap;justify-content:center;font-size:.95rem}
+  footer .flinks a{color:#d9cbb4;transition:color .2s}
+  footer .flinks a:hover{color:var(--accent)}
+  footer small{color:#b7a98f}
+
+  /* ---------- Sticky mobile CTA + floating buy ---------- */
+  .sticky-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:80;display:flex;gap:10px;align-items:center;
+    background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border:1px solid var(--line);
+    border-radius:20px;padding:10px 12px;box-shadow:var(--shadow-lg);
+    transform:translateY(170%);transition:transform .45s var(--ease);
+    padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+  .sticky-cta.show{transform:translateY(0)}
+  .sticky-cta .meta{flex:1;min-width:0}
+  .sticky-cta .meta strong{display:block;font-size:.95rem;line-height:1.2}
+  .sticky-cta .meta span{font-size:.8rem;color:var(--ink-soft)}
+  .sticky-cta .btn{padding:14px 22px;font-size:.98rem}
+  @media(min-width:780px){.sticky-cta{display:none}}
+  @media(max-width:780px){body{padding-bottom:86px}}
+
+  .float-buy{position:fixed;right:22px;bottom:24px;z-index:75;display:none;transform:translateY(140%);transition:transform .45s var(--ease)}
+  .float-buy.show{transform:translateY(0)}
+  @media(min-width:781px){.float-buy{display:inline-flex}}
+</style>
+</head>
+
+<body>
+
+<!-- ===== Reusable SVG symbols (icons & stars) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <symbol id="ic-star" viewBox="0 0 24 24"><path d="M12 2.2l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.27l-5.9 3.11 1.13-6.58L2.45 9.14l6.6-.96z"/></symbol>
+  <symbol id="ic-hat" viewBox="0 0 24 24"><path d="M7 14a4 4 0 01-1-7.9A4 4 0 0112 4a4 4 0 016 2.1A4 4 0 0117 14M7 14h10v4a2 2 0 01-2 2H9a2 2 0 01-2-2z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+  <symbol id="ic-lock" viewBox="0 0 24 24"><path d="M7 10V8a5 5 0 0110 0v2M5.5 10h13a1 1 0 011 1v8a1 1 0 01-1 1h-13a1 1 0 01-1-1v-8a1 1 0 011-1zM12 14v3"/></symbol>
+  <symbol id="ic-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 19h14"/></symbol>
+  <symbol id="ic-file" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7zM14 3v4h4M9.5 12h5M9.5 16h5"/></symbol>
+  <symbol id="ic-medal" viewBox="0 0 24 24"><path d="M12 14a5 5 0 100-10 5 5 0 000 10zM9 13.2L7.5 21l4.5-2.6L16.5 21 15 13.2"/></symbol>
+  <symbol id="ic-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 12.2a1 1 0 001 .8h9.2a1 1 0 001-.8L21 8H6M10 21a1 1 0 100-2 1 1 0 000 2zM17 21a1 1 0 100-2 1 1 0 000 2z"/></symbol>
+  <symbol id="ic-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+</defs></svg>
+
+<!-- ========== TOP BAR ========== -->
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Chef Ellie home">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-hat"/></svg></span> Chef Ellie
+    </a>
+    <a class="btn nav-cta" href="https://chefellie.gumroad.com/l/chefellie500secretrecipes?wanted=true" rel="noopener">Get Instant Access</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <span class="blob b1" aria-hidden="true"></span>
+    <span class="blob b2" aria-hidden="true"></span>
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="trust-badge reveal">
+          <span class="pill">4.9/5</span>
+          <span class="rating sm" role="img" aria-label="Rated 4.9 out of 5 stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></span>
+          Loved by 10,000+ home cooks
+        </span>
+        <h1 id="hero-title" class="reveal d1">Unlock <span class="gtext">500 Secret Recipes</span> from Chef Ellie</h1>
+        <p class="sub reveal d2">Discover mouthwatering dishes, family favorites, restaurant-quality meals, desserts, snacks, and hidden culinary secrets—all packed into one incredible cookbook.</p>
+        <div class="hero-cta reveal d3">
+          <a class="btn btn-lg pulse" href="https://chefellie.gumroad.com/l/chefellie500secretrecipes?wanted=true" rel="noopener">Get Instant Access</a>
+          <a class="btn btn-ghost" href="#categories">See What's Inside</a>
+        </div>
+        <div class="trust reveal d4">
+          <span class="avatars" aria-hidden="true">
+            <img class="ph" data-label="" data-avatar="women/65" alt="" />
+            <img class="ph" data-label="" data-avatar="men/52" alt="" />
+            <img class="ph" data-label="" data-avatar="women/12" alt="" />
+            <img class="ph" data-label="" data-avatar="men/76" alt="" />
+          </span>
+          <span>Best-selling digital cookbook · Instant download on any device</span>
+        </div>
+      </div>
+
+      <div class="hero-media reveal d2" data-parallax="0.10">
+        <div class="hero-stage">
+          <span class="hero-glow" aria-hidden="true"></span>
+
+          <span class="badge-best" aria-hidden="true"><svg><use href="#ic-medal"/></svg> Best Seller</span>
+
+          <div class="float-card fc-1" aria-hidden="true">
+            <img class="ph" data-label="Pancakes" data-img="photo-1567620905732-2d1ec7ab7445" alt="" />
+            <div class="cap">Pancakes <span class="rating" role="img" aria-label="5 stars"><svg><use href="#ic-star"/></svg></span></div>
+          </div>
+          <div class="float-card fc-2" aria-hidden="true">
+            <img class="ph" data-label="Chocolate Cake" data-img="photo-1578985545062-69928b1d9587" alt="" />
+            <div class="cap">Desserts <span class="rating" role="img" aria-label="5 stars"><svg><use href="#ic-star"/></svg></span></div>
+          </div>
+
+          <div class="chef-figure">
+            <img class="ph" data-label="Chef Ellie" data-tone="chef" src="model.png" width="480" height="600" alt="Chef Ellie, a friendly professional chef" fetchpriority="high" />
+          </div>
+
+          <div class="ebook" aria-hidden="true">
+            <div class="book">
+              <div class="cover">
+                <div class="label">Chef Ellie</div>
+                <div>
+                  <div class="num">500</div>
+                  <div class="ttl">Secret Recipes</div>
+                </div>
+                <div class="by">The Complete Cookbook</div>
+              </div>
+              <span class="pages"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SOCIAL PROOF STRIP ========== -->
+  <section class="strip" aria-label="Highlights">
+    <div class="wrap">
+      <span><span class="rating" role="img" aria-label="4.9 of 5"><svg><use href="#ic-star"/></svg></span> 4.9/5 Rating</span>
+      <span><svg class="ic"><use href="#ic-check"/></svg> 10,000+ Happy Home Cooks</span>
+      <span><svg class="ic"><use href="#ic-medal"/></svg> Best Selling Digital Cookbook</span>
+      <span><svg class="ic"><use href="#ic-check"/></svg> Loved by Beginners &amp; Experienced Cooks</span>
+    </div>
+  </section>
+
+  <!-- ========== BENEFITS (image cards) ========== -->
+  <section class="section" aria-labelledby="benefits-title">
+    <span class="blob b3" aria-hidden="true"></span>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why You'll Love It</span>
+        <h2 id="benefits-title">Everything you need to cook with confidence</h2>
+        <p>Real recipes for real life — simple enough for beginners, exciting enough for food lovers.</p>
+      </div>
+      <div class="grid benefits-grid">
+        <article class="icard reveal"><div class="media"><img class="ph" data-label="500 Recipes" data-img="photo-1504674900247-0877df9cc836" alt="An abundant spread of delicious home-cooked dishes" /></div><div class="body"><h3>500 Carefully Curated Recipes</h3><p>A complete collection covering every meal, mood and occasion you can imagine.</p></div></article>
+        <article class="icard reveal d1"><div class="media"><img class="ph" data-label="Beginner Friendly" data-img="photo-1556910103-1c02745aae4d" alt="Hands preparing fresh ingredients on a kitchen counter" /></div><div class="body"><h3>Beginner-Friendly Instructions</h3><p>Clear, step-by-step directions anyone can follow — no experience required.</p></div></article>
+        <article class="icard reveal d2"><div class="media"><img class="ph" data-label="Time-Saving" data-img="photo-1490645935967-10de6ba17061" alt="A quick, colorful healthy bowl ready in minutes" /></div><div class="body"><h3>Time-Saving Meals</h3><p>Fast, fuss-free dishes designed for busy parents and packed weeknights.</p></div></article>
+        <article class="icard reveal"><div class="media"><img class="ph" data-label="Family Favorites" data-img="photo-1547592180-85f173990554" alt="A warm family-style meal shared at the table" /></div><div class="body"><h3>Family Favorites</h3><p>Crowd-pleasing classics that bring everyone back to the table for seconds.</p></div></article>
+        <article class="icard reveal d1"><div class="media"><img class="ph" data-label="Desserts" data-img="photo-1578985545062-69928b1d9587" alt="A rich chocolate layer cake" /></div><div class="body"><h3>Desserts &amp; Sweet Treats</h3><p>Indulgent cakes, cookies and desserts to satisfy every sweet tooth.</p></div></article>
+        <article class="icard reveal d2"><div class="media"><img class="ph" data-label="International" data-img="photo-1565299624946-b28f40a0ae38" alt="Vibrant international cuisine" /></div><div class="body"><h3>International Flavors</h3><p>Bring global cuisine home with authentic dishes from around the world.</p></div></article>
+      </div>
+      <div class="center-cta reveal">
+        <a class="btn btn-lg pulse" href="https://chefellie.gumroad.com/l/chefellie500secretrecipes?wanted=true" rel="noopener">Get Instant Access</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"><svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path d="M0,32 C360,74 1080,-10 1440,32 L1440,64 L0,64 Z" fill="#fff4ea"></path></svg></div>
+
+  <!-- ========== RECIPE CATEGORIES ========== -->
+  <section class="section inside" id="categories" aria-labelledby="cat-title" style="background:linear-gradient(180deg,#fff4ea,var(--bg))">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">What's Inside</span>
+        <h2 id="cat-title">10+ delicious categories, 500 ways to cook</h2>
+        <p>From sunrise to supper and every craving in between — it's all here.</p>
+      </div>
+      <div class="grid cat-grid">
+        <article class="cat reveal"><img class="ph" data-label="Pancakes" data-img="photo-1567620905732-2d1ec7ab7445" alt="Stack of fluffy pancakes" /><span class="overlay"></span><div class="meta"><span class="tag">Breakfast</span><h3>Fluffy Pancakes</h3><span class="dish">& morning classics</span></div></article>
+        <article class="cat reveal d1"><img class="ph" data-label="Grilled Chicken" data-img="photo-1532550907401-a500c9a57435" alt="Grilled chicken with herbs" /><span class="overlay"></span><div class="meta"><span class="tag">Lunch</span><h3>Grilled Chicken</h3><span class="dish">& fresh midday meals</span></div></article>
+        <article class="cat reveal d2"><img class="ph" data-label="Steak & Pasta" data-img="photo-1546964124-0cce460f38ef" alt="Juicy steak dinner" /><span class="overlay"></span><div class="meta"><span class="tag">Dinner</span><h3>Steak &amp; Pasta</h3><span class="dish">restaurant-quality</span></div></article>
+        <article class="cat reveal d3"><img class="ph" data-label="Chocolate Cake" data-img="photo-1578985545062-69928b1d9587" alt="Chocolate cake slice" /><span class="overlay"></span><div class="meta"><span class="tag">Desserts</span><h3>Chocolate Cake</h3><span class="dish">& sweet treats</span></div></article>
+        <article class="cat reveal"><img class="ph" data-label="Fresh Salad" data-img="photo-1512621776951-a57141f2eefd" alt="Fresh garden salad" /><span class="overlay"></span><div class="meta"><span class="tag">Healthy</span><h3>Fresh Salads</h3><span class="dish">light & nourishing</span></div></article>
+        <article class="cat reveal d1"><img class="ph" data-label="Cookies" data-img="photo-1499636136210-6f4ee915583e" alt="Freshly baked cookies" /><span class="overlay"></span><div class="meta"><span class="tag">Snacks</span><h3>Cookies &amp; Chips</h3><span class="dish">anytime bites</span></div></article>
+        <article class="cat reveal d2"><img class="ph" data-label="International" data-img="photo-1565299624946-b28f40a0ae38" alt="International street food" /><span class="overlay"></span><div class="meta"><span class="tag">Global</span><h3>International</h3><span class="dish">flavors worldwide</span></div></article>
+        <article class="cat reveal d3"><img class="ph" data-label="Chef Tips" data-img="photo-1556910103-1c02745aae4d" alt="Chef preparing ingredients" /><span class="overlay"></span><div class="meta"><span class="tag">Pro Secrets</span><h3>Secret Chef Tips</h3><span class="dish">cook like a pro</span></div></article>
+      </div>
+      <div class="center-cta reveal">
+        <a class="btn btn-lg pulse" href="https://chefellie.gumroad.com/l/chefellie500secretrecipes?wanted=true" rel="noopener">Download Today</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ALTERNATING FEATURE ROWS ========== -->
+  <section class="section" aria-labelledby="feat-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Cook With Chef Ellie</span>
+        <h2 id="feat-title">Restaurant-quality results, made simple at home</h2>
+      </div>
+
+      <div class="feature reveal">
+        <div class="shot"><img class="ph" data-label="Plated dinner" data-img="photo-1467003909585-2f8a72700288" alt="Beautifully plated gourmet dinner" /></div>
+        <div>
+          <h3>Turn weeknight dinners into something special</h3>
+          <p>Chef Ellie breaks down restaurant techniques into easy steps so you can plate impressive meals without the stress.</p>
+          <ul>
+            <li><svg><use href="#ic-check"/></svg> Step-by-step photos and timing for every recipe</li>
+            <li><svg><use href="#ic-check"/></svg> Simple swaps for ingredients you already have</li>
+            <li><svg><use href="#ic-check"/></svg> Pro plating and seasoning secrets included</li>
+          </ul>
+          <a class="btn" href="https://chefellie.gumroad.com/l/chefellie500secretrecipes?wanted=true" rel="noopener"><svg class="ic"><use href="#ic-cart"/></svg> Get Instant Access</a>
+        </div>
+      </div>
+
+      <div class="feature flip reveal">
+        <div class="shot"><img class="ph" data-label="Baking" data-img="photo-1488477181946-6428a0291777" alt="Homemade desserts and baked goods" /></div>
+        <div>
+          <h3>Desserts &amp; treats the whole family will request</h3>
+          <p>From quick snacks to showstopping cakes, every sweet recipe is tested to work the first time — no guesswork.</p>
+          <ul>
+            <li><svg><use href="#ic-check"/></svg> Foolproof baking measurements and tips</li>
+            <li><svg><use href="#ic-check"/></svg> Kid-friendly recipes you can make together</li>
+            <li><svg><use href="#ic-check"/></svg> Healthier dessert options included</li>
+          </ul>
+          <a class="btn" href="https://chefellie.gumroad.com/l/chefellie500secretrecipes?wanted=true" rel="noopener"><svg class="ic"><use href="#ic-cart"/></svg> Download Today</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section" aria-labelledby="love-title" style="background:linear-gradient(180deg,var(--bg),#fff4ea)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why People Love Chef Ellie</span>
+        <h2 id="love-title">Loved by home cooks everywhere</h2>
+      </div>
+      <div class="proof-row reveal d1">
+        <span class="proof"><span class="rating" role="img" aria-label="4.9 out of 5"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></span> <span class="big">4.9/5</span> Rating</span>
+        <span class="proof"><span class="avatars" aria-hidden="true"><img class="ph" data-avatar="women/22" data-label="" alt="" /><img class="ph" data-avatar="men/40" data-label="" alt="" /><img class="ph" data-avatar="women/8" data-label="" alt="" /></span> <span class="big">10,000+</span> Happy Home Cooks</span>
+        <span class="proof"><svg class="ic" style="width:18px;height:18px;fill:none;stroke:var(--o1);stroke-width:2"><use href="#ic-medal"/></svg> Best Selling Digital Cookbook</span>
+      </div>
+      <div class="grid tgrid">
+        <article class="quote reveal">
+          <span class="rating lg" role="img" aria-label="5 out of 5 stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></span>
+          <blockquote>"These recipes transformed my family dinners!"</blockquote>
+          <div class="who"><img class="ph" data-avatar="women/68" data-label="" alt="Portrait of Sarah M." /><div><div class="nm">Sarah M.</div><div class="role">Busy mom of three</div></div></div>
+          <span class="verified"><svg><use href="#ic-check"/></svg> Verified buyer</span>
+        </article>
+        <article class="quote reveal d1">
+          <span class="rating lg" role="img" aria-label="5 out of 5 stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></span>
+          <blockquote>"Easy to follow and absolutely delicious."</blockquote>
+          <div class="who"><img class="ph" data-avatar="men/32" data-label="" alt="Portrait of Michael R." /><div><div class="nm">Michael R.</div><div class="role">Home cooking beginner</div></div></div>
+          <span class="verified"><svg><use href="#ic-check"/></svg> Verified buyer</span>
+        </article>
+        <article class="quote reveal d2">
+          <span class="rating lg" role="img" aria-label="5 out of 5 stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></span>
+          <blockquote>"Worth every penny."</blockquote>
+          <div class="who"><img class="ph" data-avatar="women/44" data-label="" alt="Portrait of Jessica L." /><div><div class="nm">Jessica L.</div><div class="role">Food lover & foodie</div></div></div>
+          <span class="verified"><svg><use href="#ic-check"/></svg> Verified buyer</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRUST BADGES ========== -->
+  <section class="section" aria-labelledby="trust-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal"><h2 id="trust-title" class="display" style="font-size:clamp(1.6rem,3.4vw,2.3rem)">Shop with confidence</h2></div>
+      <div class="grid trust-grid">
+        <div class="tbadge reveal"><div class="ring"><svg><use href="#ic-lock"/></svg></div><h3>Secure Checkout</h3><p>Encrypted &amp; protected payment</p></div>
+        <div class="tbadge reveal d1"><div class="ring"><svg><use href="#ic-download"/></svg></div><h3>Instant Download</h3><p>Get it immediately after purchase</p></div>
+        <div class="tbadge reveal d2"><div class="ring"><svg><use href="#ic-file"/></svg></div><h3>Digital Product</h3><p>Read on phone, tablet or laptop</p></div>
+        <div class="tbadge reveal d3"><div class="ring"><svg><use href="#ic-medal"/></svg></div><h3>Best Seller</h3><p>Trusted by 10,000+ cooks</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STATS ========== -->
+  <section class="section stats" aria-label="By the numbers">
+    <span class="blob b2" aria-hidden="true" style="opacity:.25"></span>
+    <div class="wrap">
+      <div class="grid stats-grid">
+        <div class="stat reveal"><div class="num" data-count="500" data-suffix="+">0</div><div class="lbl">Recipes</div></div>
+        <div class="stat reveal d1"><div class="num" data-count="10" data-suffix="+">0</div><div class="lbl">Categories</div></div>
+        <div class="stat reveal d2"><div class="num">100%</div><div class="lbl">Beginner Friendly</div></div>
+        <div class="stat reveal d3"><div class="num" data-count="10000" data-suffix="+">0</div><div class="lbl">Happy Cooks</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FINAL CTA ========== -->
+  <section class="section finale" aria-labelledby="finale-title">
+    <div class="wrap">
+      <div class="finale-card reveal">
+        <div class="finale-copy">
+          <span class="eyebrow">Limited-Time Digital Edition</span>
+          <h2 id="finale-title">Start Cooking Like a Pro Today</h2>
+          <p>Get instant access to Chef Ellie's complete collection of 500 secret recipes and start creating unforgettable meals.</p>
+          <a class="btn btn-lg pulse" href="https://chefellie.gumroad.com/l/chefellie500secretrecipes?wanted=true" rel="noopener"><svg class="ic"><use href="#ic-cart"/></svg> Download Chef Ellie's 500 Secret Recipe</a>
+          <div class="finale-guarantee">
+            <span><svg><use href="#ic-lock"/></svg> Secure checkout</span>
+            <span><svg><use href="#ic-bolt"/></svg> Instant access</span>
+            <span><svg><use href="#ic-download"/></svg> Download today</span>
+          </div>
+        </div>
+        <div class="finale-visual" aria-hidden="true">
+          <div class="chef-card"><img class="ph" data-label="Chef Ellie" data-tone="chef" src="model.png" width="280" height="350" alt="" /></div>
+          <div class="ebook">
+            <div class="book">
+              <div class="cover">
+                <div class="label">Chef Ellie</div>
+                <div><div class="num">500</div><div class="ttl">Secret Recipes</div></div>
+                <div class="by">The Complete Cookbook</div>
+              </div>
+              <span class="pages"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-hat"/></svg></span> Chef Ellie</a>
+    <nav class="flinks" aria-label="Footer">
+      <a href="#categories">What's Inside</a>
+      <a href="#love-title">Reviews</a>
+      <a href="https://chefellie.gumroad.com/l/chefellie500secretrecipes?wanted=true" rel="noopener">Get the Cookbook</a>
+    </nav>
+    <small>© 2025 Chef Ellie. All Rights Reserved.</small>
+  </div>
+</footer>
+
+<!-- ========== FLOATING DESKTOP PURCHASE BUTTON ========== -->
+<a class="btn float-buy pulse" id="floatBuy" href="https://chefellie.gumroad.com/l/chefellie500secretrecipes?wanted=true" rel="noopener"><svg class="ic"><use href="#ic-cart"/></svg> Get Instant Access</a>
+
+<!-- ========== STICKY MOBILE CTA ========== -->
+<div class="sticky-cta" id="stickyCta" role="region" aria-label="Get the cookbook">
+  <div class="meta"><strong>500 Secret Recipes</strong><span>by Chef Ellie · instant access</span></div>
+  <a class="btn" href="https://chefellie.gumroad.com/l/chefellie500secretrecipes?wanted=true" rel="noopener">Download Today</a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- Image sources + graceful SVG fallback ---- */
+  var UNSPLASH = 'https://images.unsplash.com/';
+  var IMG_PARAMS = '?auto=format&fit=crop&w=900&q=72';
+
+  function svgFallback(label, tone){
+    var a = '#FF914D', b = '#FF6B35';
+    if(tone === 'chef'){ a = '#FFD166'; b = '#FF6B35'; }
+    var txt = label ? '<text x="50%" y="52%" font-family="Georgia,serif" font-size="44" font-weight="700" fill="#ffffff" fill-opacity="0.95" text-anchor="middle">'+label+'</text>'
+                    : '<g fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M360 250a90 90 0 100 180M520 250v180M500 250v70a20 20 0 0040 0v-70"/></g>';
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+a+'"/><stop offset="1" stop-color="'+b+'"/></linearGradient></defs><rect width="900" height="700" fill="url(#g)"/>'+txt+'</svg>';
+    return 'data:image/svg+xml;utf8,'+encodeURIComponent(svg);
+  }
+
+  function setFallback(img){
+    if(img.dataset.fbk) return;            /* avoid loops */
+    img.dataset.fbk = '1';
+    img.src = svgFallback(img.getAttribute('data-label') || '', img.getAttribute('data-tone') || '');
+  }
+
+  document.querySelectorAll('img.ph').forEach(function(img){
+    var photo = img.getAttribute('data-img');
+    var avatar = img.getAttribute('data-avatar');
+    /* assign remote source unless an explicit src (e.g. chef-ellie.png) is already set */
+    if(!img.getAttribute('src')){
+      if(photo) img.src = UNSPLASH + photo + IMG_PARAMS;
+      else if(avatar) img.src = 'https://randomuser.me/api/portraits/' + avatar + '.jpg';
+      else setFallback(img);
+    }
+    img.loading = img.getAttribute('fetchpriority') === 'high' ? 'eager' : 'lazy';
+    img.decoding = 'async';
+    img.addEventListener('error', function(){ setFallback(img); });
+    /* if it already failed before listener attached */
+    if(img.complete && img.naturalWidth === 0) setFallback(img);
+  });
+
+  /* ---- Fade-up reveal ---- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    },{threshold:.12, rootMargin:'0px 0px -8% 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else { reveals.forEach(function(el){ el.classList.add('in'); }); }
+
+  /* ---- Animated counters ---- */
+  function animateCount(el){
+    var target = parseInt(el.getAttribute('data-count'),10);
+    var suffix = el.getAttribute('data-suffix') || '';
+    if(reduce){ el.textContent = target.toLocaleString() + suffix; return; }
+    var dur = 1600, start = null;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start)/dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.floor(eased * target).toLocaleString() + suffix;
+      if(p < 1) requestAnimationFrame(step); else el.textContent = target.toLocaleString() + suffix;
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll('[data-count]');
+  if('IntersectionObserver' in window){
+    var co = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ animateCount(e.target); co.unobserve(e.target); } });
+    },{threshold:.6});
+    counters.forEach(function(el){ co.observe(el); });
+  } else { counters.forEach(function(el){ el.textContent = el.getAttribute('data-count') + (el.getAttribute('data-suffix')||''); }); }
+
+  /* ---- Sticky mobile CTA + floating buy + parallax ---- */
+  var sticky = document.getElementById('stickyCta');
+  var floatBuy = document.getElementById('floatBuy');
+  var hero = document.querySelector('.hero');
+  function onScroll(){
+    if(hero){
+      var past = (hero.getBoundingClientRect().bottom < 60);
+      if(sticky) sticky.classList.toggle('show', past);
+      if(floatBuy) floatBuy.classList.toggle('show', past);
+    }
+    if(!reduce){
+      var p = document.querySelector('[data-parallax]');
+      if(p){ var y = window.pageYOffset * parseFloat(p.getAttribute('data-parallax')); p.style.transform = 'translateY(' + (-y) + 'px)'; }
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+})();
+</script>
+</body>
+</html>
